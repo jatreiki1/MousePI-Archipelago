@@ -1,0 +1,22 @@
+name: Mouse
+game: Mouse PI for Hire Live
+description: Conservative traversal logic, safe vanilla pickups (no experimental native locks).
+Mouse PI for Hire Live:
+  extra_collectibles: false
+  clues_required: 10
+  accessibility: full
+  progression_balancing: 50
+  experimental_ability_lock: false
+  experimental_weapon_lock: false
+  experimental_finale_gate: false
+  # Restore all 7 mapped abilities and 11 mapped weapons in the confirmed finale.
+  finale_assistance: true
+  # 18 native pickup bonus checks, restricted to filler rewards.
+  pickup_checks: true
+  death_link: false
+  shop_information: full
+  ammo_weight: 40
+  cash_weight: 32
+  cheese_weight: 24
+  armor_weight: 16
+  schematic_weight: 16
